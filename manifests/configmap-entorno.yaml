@@ -7,7 +7,7 @@ metadata:
     app.kubernetes.io/part-of: aos-argocd
 data:
   data:
-  ENTORNO: V1-ROLLBACK
+  ENTORNO: V2-ROLLBACK
   CATALOGO_MENSAJE: Catalogo actualizado via GitOps sin tocar imagen
   PEDIDOS_MENSAJE: Servicio de pedidos disponible
   USUARIOS_MENSAJE: Servicio de usuarios disponible
